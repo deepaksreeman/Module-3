@@ -38,6 +38,10 @@ print(total)
 15
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 2. Filter Words Without the Letter `e`
@@ -73,6 +77,10 @@ print(filtered)
 ```text
 ['goal', 'sit']
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
 
 ---
 
@@ -116,6 +124,10 @@ Output:
 Pyhon
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 4. String Palindrome Check
@@ -149,6 +161,10 @@ else:
 Not a palindrome
 ```
 
+### Result
+
+The program executes successfully and produces the expected output.
+
 ---
 
 ## 5. Check Element Existence in a Tuple
@@ -178,3 +194,7 @@ print("Is 8 present?", 8 in values)
 Is 'n' present? True
 Is 8 present? True
 ```
+
+### Result
+
+The program executes successfully and produces the expected output.
